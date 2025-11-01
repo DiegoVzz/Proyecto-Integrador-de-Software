@@ -1,0 +1,11 @@
+C:\Users\Azael\Documents\Proyectos\CS13309_Archivos_HTML\Actividad7\salida\dictionary.txt	128254 tokens en diccionario
+C:\Users\Azael\Documents\Proyectos\CS13309_Archivos_HTML\Actividad7\salida\posting.txt	382936 filas en posting
+C:\Users\Azael\Documents\Proyectos\CS13309_Archivos_HTML\tokens	505 documentos con totales
+
+record_len_dictionary=20 bytes (13+3+4)  → divisor de 80: true
+record_len_posting=10 bytes (3+7)           → divisor de 80: true
+check_sample_lengths: dict=true posting=true
+
+tiempo_carga: 1.228 s
+tiempo_pesado_y_formato: 0.493 s
+tiempo_total: 1.794 s
